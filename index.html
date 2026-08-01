@@ -1,0 +1,101 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width,initial-scale=1'>
+  <title>Our Little Date 💗</title>
+  <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+  <div class='sky'>
+    <div class='cloud c1'></div>
+    <div class='cloud c2'></div>
+    <div class='sparkles'>✦　♡　✧　♡　✦</div>
+  </div>
+  <div class='hills'></div>
+  <div class='ground'></div>
+  
+  <main class='card'>
+    <!-- Screen 1: Ask -->
+    <section class='screen active' id='ask'>
+      <div class='photo-frame'>
+        <img class='gif-display' src='https://media.tenor.com/y2hS5HM3h4AAAAAi/cute-cat.gif' alt='Cute Cat Asking'>
+      </div>
+      <h1>Will you go<br>out with me?</h1>
+      <div class='buttons'>
+        <button class='big' id='yes'>YES+</button>
+        <button id='no'>No</button>
+      </div>
+      <p id='tease'>Are you sure? ♡</p>
+    </section>
+
+    <!-- Screen 2: Yay -->
+    <section class='screen' id='yay'>
+      <div class='photo-frame'>
+        <img class='gif-display' src='https://media.tenor.com/gUiu1zyxfzYAAAAi/bear-kiss-bear-kisses.gif' alt='Cute Cats Kissing'>
+      </div>
+      <h1>YAY!</h1>
+      <p>I'm so glad u said yes.</p>
+      <button data-next='date'>PRESS TO CONTINUE →</button>
+    </section>
+
+    <!-- Screen 3: Pick a Date -->
+    <section class='screen' id='date'>
+      <div class='photo-frame'>
+        <img class='gif-display' src='https://media.tenor.com/w1i4n6w5zLAAAAAi/peach-goma-shy.gif' alt='Shy Cat'>
+        <div class='date-tag'>Maybeeeeee</div>
+      </div>
+      <h1>PICK A DATE</h1>
+      <p>Choose the day for our cute little plan.</p>
+      <input id='dateInput' type='date' min='2026-01-01' max='2026-12-31'>
+      <button id='dateNext'>CONTINUE →</button>
+    </section>
+
+    <!-- Screen 4: Pick Activity -->
+    <section class='screen' id='activity'>
+      <h1>WHAT WOULD YOU LIKE TO DO?</h1>
+      <div class='grid'>
+        <button><span class="emoji">🍽️</span> Dinner Date</button>
+        <button><span class="emoji">🎬</span> Movie Night</button>
+        <button><span class="emoji">☕</span> Coffee & Walk</button>
+        <button><span class="emoji">🧺</span> Picnic</button>
+        <button><span class="emoji">⛳</span> Mini Golf</button>
+        <button><span class="emoji">🎁</span> Surprise Me</button>
+      </div>
+      <button id='lock'>LOCK IT IN 🔒</button>
+    </section>
+
+    <!-- Screen 5: Final Ticket -->
+    <section class='screen' id='final'>
+      <div class='photo-frame'>
+        <img class='gif-display' src='https://media.tenor.com/0z_w4kQ11pIAAAAi/peach-and-goma-peach-goma.gif' alt='Cats Hugging'>
+      </div>
+      <h1>IT'S A DATE!</h1>
+      <div class='ticket' id='ticketClickable' style='cursor: pointer;'>
+        <b>DATE:</b> <span id='chosenDate'></span><br>
+        <b>ACTIVITY:</b> <span id='chosenActivity'></span>
+      </div>
+      <p class='love'>See you there, cutie ♡</p>
+    </section>
+  </main>
+
+  <!-- Floating Text File Note Pop-up (love_note.txt) -->
+  <div class='note-modal' id='loveNoteModal'>
+    <div class='note-header'>
+      <span class='note-title'>love_note.txt</span>
+      <button class='note-close' id='closeNote'>X</button>
+    </div>
+    <div class='note-content'>
+      <p>you're really cute no matter what. don't let anyone tell you any different, okay?</p>
+      <p>you make every ordinary day feel special.</p>
+      <p>today and every day, I celebrate you and us.</p>
+      <div class='note-footer'>
+        xoxo,<br>
+        sadhwi
+      </div>
+    </div>
+  </div>
+  
+  <script src='script.js'></script>
+</body>
+</html>
